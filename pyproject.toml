@@ -1,3 +1,10 @@
-[build-system]
-requires = ["setuptools>=42", "wheel"]
-build-backend = "setuptools.build_meta"
+[project]
+name = "actuonix-lac"
+version = "0.1.0"
+description = "Python controller for Actuonix Linear Actuator Control Board"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "libusb>=1.0.29.post1",
+    "pyusb>=1.3.1",
+]
